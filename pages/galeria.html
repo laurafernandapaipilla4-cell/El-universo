@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galería</title>
+
+<link rel="stylesheet" href="../css/styles.css">
+
+<style>
+
+.galeria{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+padding:40px;
+
+}
+
+.galeria img{
+
+width:100%;
+
+height:180px;
+
+object-fit:contain;
+
+background:white;
+
+padding:15px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px gray;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="../img/logo.png" class="logo">
+
+<h1>Galería del Sistema Solar</h1>
+
+</header>
+
+<nav>
+
+<ul>
+
+<li><a href="../index.html">Inicio</a></li>
+
+<li><a href="servicios.html">Planetas</a></li>
+
+<li><a href="galeria.html">Galería</a></li>
+
+<li><a href="contacto.html">Contacto</a></li>
+
+</ul>
+
+</nav>
+
+<section class="galeria">
+
+<img src="../img/sol.png">
+
+<img src="../img/mercurio.png">
+
+<img src="../img/venus.png">
+
+<img src="../img/tierra.png">
+
+<img src="../img/marte.png">
+
+<img src="../img/jupiter.png">
+
+<img src="../img/saturno.png">
+
+<img src="../img/urano.png">
+
+<img src="../img/neptuno.png">
+
+</section>
+
+<footer>
+
+<p>Galería del Sistema Solar</p>
+
+</footer>
+
+</body>
+
+</html>
